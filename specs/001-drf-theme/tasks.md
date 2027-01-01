@@ -4,7 +4,7 @@
 
 ## Phase 1: Setup
 
-- [ ] T001 Package metadata, Dev Container and CI
+- [x] T001 Package metadata, Dev Container and CI
 - [ ] T002 Build of the stylesheets and licence notices in frontend/
 
 ## Phase 2: A project to look at

@@ -34,6 +34,6 @@
 
 ## Phase 7: Release
 
-- [ ] T013 README, docs/ and pictures
+- [x] T013 README, docs/ and pictures
 - [ ] T014 Package check, preview and release workflow
 - [x] T015 Older releases of REST framework in noxfile.py and CI

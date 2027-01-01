@@ -28,6 +28,13 @@ uv run nox -s releases                           # older releases of REST framew
 `example/states.py` has the pages: one line for each state, such as `login-error`. Tests, pictures and the preview
 all use it.
 
+The jobs of CI run in the Dev Container with [act](https://github.com/nektos/act). Run them before a pull request:
+
+```bash
+bash scripts/act.sh                                 # all jobs
+bash scripts/act.sh -j tests --matrix django:5.2    # one of them
+```
+
 ## Stylesheets
 
 Sources are in `frontend/src`. After a change:

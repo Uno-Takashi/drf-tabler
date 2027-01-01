@@ -1,6 +1,7 @@
 """The parts of the page have the look of Tabler: against its own stylesheet, with the markup of its documentation."""
 
 import json
+import os
 from pathlib import Path
 
 import pytest
@@ -16,7 +17,7 @@ LOOK = f"(element) => Object.fromEntries({json.dumps(NAMES)}.map((name) => [name
 @pytest.mark.parametrize("name", SAMPLES["samples"])
 def test_a_part(name, scheme, show, new_page):
     stylesheet = FRONTEND / "node_modules" / SAMPLES["stylesheet"]
-    if not stylesheet.exists():
+    if not stylesheet.exists() and "CI" not in os.environ:
         pytest.skip("npm --prefix frontend ci")
     sample = SAMPLES["samples"][name]
     options = {"color_scheme": scheme, "reduced_motion": "reduce"}

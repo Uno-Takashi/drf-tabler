@@ -2,6 +2,8 @@ import pytest
 from django.test import override_settings
 from playwright.sync_api import expect
 
+from .reading import faint_under_the_mouse
+
 BACKGROUND = "getComputedStyle(document.body).backgroundColor"
 
 
@@ -24,31 +26,33 @@ def test_a_fixed_scheme_wins_over_the_system(name, system, show, new_page):
 @pytest.mark.parametrize("name", ["list", "login", "admin-list"])
 def test_the_focus_can_be_seen(name, show, new_page):
     """Every stop of the Tab key looks different with the focus."""
-    page = new_page(reduced_motion="reduce")
+    page = new_page()
     show(page, name)
+    page.add_style_tag(content="*, ::before, ::after { transition: none !important }")
     look = """element => {
         const names = ["outline", "boxShadow", "borderColor", "backgroundColor", "backgroundImage"];
         const parts = [[element], [element, "::after"], [element.parentElement]];
         return JSON.stringify(parts.map((part) => names.map((name) => getComputedStyle(...part)[name])));
     }"""
+    state = """element => JSON.stringify({
+        element: element.outerHTML,
+        focus: [document.hasFocus(), element.matches(":focus"), element.matches(":focus-visible")],
+        active: document.activeElement.outerHTML.slice(0, 200),
+    })"""
     stops = page.locator("a[href]:visible, button:visible, :is(input, select, textarea):visible")
+    assert stops.count() >= 3
     for index in range(stops.count()):
         stop = stops.nth(index)
         page.evaluate("document.activeElement.blur()")
         before = stop.evaluate(look)
         page.keyboard.press("Shift")
         stop.focus()
-        for _ in range(50):
-            page.wait_for_timeout(20)
-            if stop.evaluate(look) != before:
-                break
-        else:
-            pytest.fail(stop.evaluate("element => element.outerHTML"))
+        assert stop.evaluate(look) != before, stop.evaluate(state)
 
 
 @pytest.mark.parametrize("scheme", ["light", "dark"])
 @pytest.mark.parametrize("name", ["detail", "detail-delete", "admin-list", "login"])
-def test_links_and_buttons_can_be_read_under_the_mouse(name, scheme, show, new_page, faint_under_the_mouse):
+def test_links_and_buttons_can_be_read_under_the_mouse(name, scheme, show, new_page):
     page = new_page(color_scheme=scheme)
     show(page, name)
     assert faint_under_the_mouse(page) == []

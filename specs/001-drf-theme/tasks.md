@@ -1,0 +1,39 @@
+# Tasks: Tabler theme for Django REST framework
+
+**Input**: spec.md, plan.md, contracts/public-api.md
+
+## Phase 1: Setup
+
+- [ ] T001 Package metadata, Dev Container and CI
+- [ ] T002 Build of the stylesheets and licence notices in frontend/
+
+## Phase 2: A project to look at
+
+- [ ] T003 Example API with every page in example/states.py
+- [ ] T004 Pictures in scripts/screenshot.py
+
+## Phase 3: User Story 1 - Installing the theme (P1)
+
+- [ ] T005 [US1] Templates that extend their namesakes in templates/rest_framework/
+- [ ] T006 [US1] Check of the order in checks.py
+- [ ] T007 [US1] The body of every page against REST framework itself in tests/integration/test_states.py
+
+## Phase 4: User Story 2 - Trying an API (P1)
+
+- [ ] T008 [US2] Light and dark, phones and contrast in tests/e2e/test_states.py
+- [ ] T009 [US2] Requests, menus, tabs and boxes in tests/e2e/test_use.py
+- [ ] T010 [US2] The parts against the stylesheet of Tabler in tests/e2e/test_fidelity.py
+
+## Phase 5: User Story 3 - The look of the project (P2)
+
+- [ ] T011 [US3] Options and their checks in conf.py and kit.py
+
+## Phase 6: User Story 4 - An update of REST framework (P2)
+
+- [ ] T012 [US4] Both markups in frontend/names.mjs, tried with the main branch
+
+## Phase 7: Release
+
+- [ ] T013 README, docs/ and pictures
+- [ ] T014 Package check, preview and release workflow
+- [ ] T015 Older releases of REST framework in noxfile.py and CI

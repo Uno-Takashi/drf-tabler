@@ -31,3 +31,6 @@
 .-page {
     display: inline-flex;
 }
+:is(.btn-primary, .btn-danger) {
+    background-image: linear-gradient(rgb(255 255 255 / 0.12), transparent 30%);
+}

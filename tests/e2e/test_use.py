@@ -92,6 +92,7 @@ def test_the_admin_pages(page):
     page.goto(f"{page.url}?format=admin")
     page.get_by_role("button", name="Create").click()
     box = page.locator("#createModal")
+    expect(box).to_be_focused()
     box.locator("[name=title]").fill("Falkner")
     box.locator("[name=price]").fill("9")
     box.locator("button", has_text="Save").click()

@@ -5,7 +5,7 @@
 ## Phase 1: Setup
 
 - [x] T001 Package metadata, Dev Container and CI
-- [ ] T002 Build of the stylesheets and licence notices in frontend/
+- [x] T002 Build of the stylesheets and licence notices in frontend/
 
 ## Phase 2: A project to look at
 
@@ -14,8 +14,8 @@
 
 ## Phase 3: User Story 1 - Installing the theme (P1)
 
-- [ ] T005 [US1] Templates that extend their namesakes in templates/rest_framework/
-- [ ] T006 [US1] Check of the order in checks.py
+- [x] T005 [US1] Templates that extend their namesakes in templates/rest_framework/
+- [x] T006 [US1] Check of the order in checks.py
 - [ ] T007 [US1] The body of every page against REST framework itself in tests/integration/test_states.py
 
 ## Phase 4: User Story 2 - Trying an API (P1)
@@ -26,11 +26,11 @@
 
 ## Phase 5: User Story 3 - The look of the project (P2)
 
-- [ ] T011 [US3] Options and their checks in conf.py and kit.py
+- [x] T011 [US3] Options and their checks in conf.py and kit.py
 
 ## Phase 6: User Story 4 - An update of REST framework (P2)
 
-- [ ] T012 [US4] Both markups in frontend/names.mjs, tried with the main branch
+- [x] T012 [US4] Both markups in frontend/names.mjs, tried with the main branch
 
 ## Phase 7: Release
 

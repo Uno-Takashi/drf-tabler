@@ -1,0 +1,17 @@
+{
+  "name": "drf-tabler-frontend",
+  "private": true,
+  "type": "module",
+  "description": "Builds the assets that ship inside the Python package.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node build.mjs --check"
+  },
+  "devDependencies": {
+    "@tabler/core": "1.8.8",
+    "bootstrap": "5.3.9",
+    "lightningcss": "1.33.0",
+    "postcss": "8.5.35",
+    "postcss-selector-parser": "7.2.1"
+  }
+}

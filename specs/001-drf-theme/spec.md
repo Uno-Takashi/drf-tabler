@@ -68,7 +68,8 @@ A developer installs the next version of REST framework, whose pages have the cl
 
 - **SC-001**: Installing needs one line in the settings.
 - **SC-002**: The body of every page is the same as without the theme.
-- **SC-003**: Text has a contrast of 4.5 on every page, light or dark, wide or narrow.
+- **SC-003**: Text, hints in empty fields included, has a contrast of 4.5 on every page, light or dark, wide or narrow, and
+  under the mouse. The same texts can be seen as without the theme, in windows from 320 pixels.
 - **SC-004**: Buttons, fields and tables have the computed styles of Tabler.
 - **SC-005**: The wheel works in an empty project with hashed static files, without Node.js.
 - **SC-006**: The tests pass on every supported Python and Django, and on REST framework from 3.15 to the newest

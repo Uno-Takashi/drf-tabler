@@ -37,3 +37,9 @@
 - [x] T013 README, docs/ and pictures
 - [x] T014 Package check, preview and release workflow
 - [x] T015 Older releases of REST framework in noxfile.py and CI
+
+## Phase 8: Review of the tests
+
+- [x] T016 [US2] What a visitor can see and read in tests/e2e/reading.py and tests/e2e/reading.js
+- [x] T017 [US1] The checks as `manage.py check` runs them in tests/unit/test_options.py
+- [x] T018 The jobs of CI with act in .devcontainer/, .actrc and scripts/act.sh

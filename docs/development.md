@@ -23,7 +23,10 @@ uv run nox -s releases                           # older releases of REST framew
 |---|---|
 | `tests/unit` | Options, checks and template tags |
 | `tests/integration` | The HTML of every page is that of REST framework, own templates, and a rule for every class name |
-| `tests/e2e` | Every page in light and dark, on a computer and a phone, with [axe](https://github.com/dequelabs/axe-core); adding, changing and deleting; menus, tabs and boxes; each part against the stylesheet of Tabler (`frontend/samples.json`) |
+| `tests/e2e/test_states.py` | Every page in light and dark, on a computer and a phone: text has enough contrast ([axe](https://github.com/dequelabs/axe-core)), the same texts can be seen as without the theme, and no window is too narrow |
+| `tests/e2e/test_looks.py` | The focus, links and buttons under the mouse, the options for the look |
+| `tests/e2e/test_fidelity.py` | Each part against the stylesheet of Tabler (`frontend/samples.json`) |
+| `tests/e2e/test_use.py` | Adding, changing and deleting; menus, tabs and boxes |
 
 `example/states.py` has the pages: one line for each state, such as `login-error`. Tests, pictures and the preview
 all use it.

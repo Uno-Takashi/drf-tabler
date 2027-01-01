@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.woff2 binary
+
+# Built by frontend/build.mjs.
+src/drf_tabler/static/drf_tabler/css/*.css linguist-generated -diff
+frontend/package-lock.json linguist-generated
+uv.lock linguist-generated

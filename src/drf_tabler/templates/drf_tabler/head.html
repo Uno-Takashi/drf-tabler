@@ -1,0 +1,4 @@
+{% load drf_tabler %}{% theme as theme %}
+<meta name="color-scheme" content="{{ theme.scheme }}">
+{% for url in theme.stylesheets %}<link rel="stylesheet" href="{{ url }}">
+{% endfor %}

@@ -1,0 +1,10 @@
+{% extends "rest_framework/login_base.html" %}
+{% load drf_tabler %}
+{% block branding %}
+    {% theme as theme %}
+    {% if theme.site_name or theme.logo %}
+        <h3>{% include "drf_tabler/name.html" %}</h3>
+    {% else %}
+        {{ block.super }}
+    {% endif %}
+{% endblock %}

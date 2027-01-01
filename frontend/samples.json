@@ -1,0 +1,69 @@
+{
+  "stylesheet": "@tabler/core/dist/css/tabler.css",
+  "root": {
+    "light": "data-bs-theme=\"light\"",
+    "dark": "data-bs-theme=\"dark\""
+  },
+  "samples": {
+    "primary button": {
+      "html": "<button class=\"btn btn-primary\" data-sample>POST</button>",
+      "state": "list",
+      "ours": ".form-actions .btn-primary"
+    },
+    "outline button": {
+      "html": "<button class=\"btn btn-outline-secondary\" data-sample>Search</button>",
+      "state": "list-filters",
+      "ours": "#filtersModal .input-group .btn"
+    },
+    "destructive button": {
+      "html": "<button class=\"btn btn-danger\" data-sample>Delete</button>",
+      "state": "detail",
+      "ours": ".btn-danger"
+    },
+    "input": {
+      "html": "<input class=\"form-control\" type=\"text\" data-sample>",
+      "state": "list",
+      "ours": "input[name=title]"
+    },
+    "invalid input": {
+      "html": "<input class=\"form-control is-invalid\" type=\"text\" data-sample>",
+      "state": "fields-error",
+      "ours": "input[name=password]"
+    },
+    "select": {
+      "html": "<select class=\"form-select\" data-sample><option>A</option></select>",
+      "state": "list",
+      "ours": "select[name=binding]"
+    },
+    "textarea": {
+      "html": "<textarea class=\"form-control\" data-sample></textarea>",
+      "state": "list",
+      "ours": "textarea[name=summary]"
+    },
+    "checkbox": {
+      "html": "<input class=\"form-check-input\" type=\"checkbox\" checked data-sample>",
+      "state": "detail",
+      "ours": "input[name=in_stock]"
+    },
+    "label": {
+      "html": "<label class=\"form-label\" data-sample>Title</label>",
+      "state": "list",
+      "ours": "label"
+    },
+    "table": {
+      "html": "<table class=\"table\"><tbody><tr><td data-sample>1</td></tr></tbody></table>",
+      "state": "admin-list",
+      "ours": "td"
+    },
+    "page": {
+      "html": "<ul class=\"pagination\"><li class=\"page-item\"><a class=\"page-link\" href=\"#\" data-sample>2</a></li></ul>",
+      "state": "list",
+      "ours": ".pagination > li:not(.active, .disabled) > a"
+    },
+    "current page": {
+      "html": "<ul class=\"pagination\"><li class=\"page-item active\"><a class=\"page-link\" href=\"#\" data-sample>1</a></li></ul>",
+      "state": "list",
+      "ours": ".pagination > li.active > a"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+/* The names of the frame (frame.css) for the colours of Tabler, and where it meets the markup of REST framework. */
+:root {
+    --dr-page: var(--tblr-body-bg);
+    --dr-surface: var(--tblr-bg-surface);
+    --dr-bar: var(--tblr-bg-surface);
+    --dr-text: var(--tblr-body-color);
+    --dr-muted: var(--tblr-secondary-color);
+    --dr-border: var(--tblr-border-color);
+    --dr-hover: var(--tblr-active-bg);
+    --dr-code: var(--tblr-bg-surface-secondary);
+    --dr-link: var(--tblr-link-color);
+    --dr-primary: var(--tblr-primary);
+    --dr-accent: var(--tblr-primary);
+    --dr-danger: var(--tblr-danger);
+    --dr-radius: var(--tblr-border-radius);
+    --dr-size: var(--tblr-body-font-size);
+    --dr-font: var(--tblr-body-font-family);
+    --dr-mono: var(--tblr-font-monospace);
+}
+@dark {
+    :root {
+        --dr-danger: color-mix(in srgb, var(--tblr-danger) 70%, #fff);
+    }
+}
+.-check:not(:checked) {
+    border-color: color-mix(in srgb, var(--tblr-secondary-color) 60%, transparent);
+}
+.-menu-open {
+    display: block;
+}
+.-page {
+    display: inline-flex;
+}

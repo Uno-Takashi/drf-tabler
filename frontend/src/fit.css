@@ -1,0 +1,53 @@
+/* Sizes and distances on the pages of REST framework */
+.breadcrumb {
+    margin: 1.25rem 0 0.75rem;
+    padding: 0;
+}
+.-label:not(.-side-label, .-check-label),
+form.form label {
+    display: block;
+    margin-block-end: 0.5rem;
+}
+.-side-label {
+    align-items: flex-start;
+    margin-block-end: 0.5rem;
+}
+@media (min-width: 40rem) {
+    .-row > .-side-label:not(.modal *) {
+        margin-block-end: 0;
+        padding-block-start: 0.5rem;
+    }
+}
+.-select {
+    width: 100%;
+}
+.-select:is([multiple], [size]:not([size="1"])) {
+    height: 7.5rem;
+    background-image: none;
+}
+.-textarea {
+    min-height: 6rem;
+}
+[id$="generic-content-form"] textarea {
+    min-height: 12rem;
+    font-family: var(--dr-mono);
+    font-size: 0.8125rem;
+}
+.-check-label {
+    display: inline-flex;
+    margin: 0;
+}
+.-check-label.-check-inline {
+    margin-inline-end: 1rem;
+}
+.-login-error {
+    margin: 0 0 1rem;
+}
+.-card {
+    display: block;
+    padding: 1.5rem;
+}
+.-input:focus:not(:focus-visible) {
+    outline: 2px solid var(--dr-accent);
+    outline-offset: 1px;
+}

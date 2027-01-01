@@ -1,0 +1,15 @@
+{% extends "rest_framework/base.html" %}
+{% load rest_framework %}
+{% block title %}Order{% endblock %}
+{% block content %}
+    <h1>Order</h1>
+    <form method="post">
+        {% csrf_token %}
+        {% render_form serializer template_pack="rest_framework/vertical" %}
+        <button class="btn btn-primary">Send</button>
+    </form>
+    <h2>Beside each other</h2>
+    <form class="form-inline">
+        {% render_form serializer template_pack="rest_framework/inline" %}
+    </form>
+{% endblock %}

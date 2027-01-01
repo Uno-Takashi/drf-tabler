@@ -9,14 +9,14 @@
 
 ## Phase 2: A project to look at
 
-- [ ] T003 Example API with every page in example/states.py
+- [x] T003 Example API with every page in example/states.py
 - [ ] T004 Pictures in scripts/screenshot.py
 
 ## Phase 3: User Story 1 - Installing the theme (P1)
 
 - [x] T005 [US1] Templates that extend their namesakes in templates/rest_framework/
 - [x] T006 [US1] Check of the order in checks.py
-- [ ] T007 [US1] The body of every page against REST framework itself in tests/integration/test_states.py
+- [x] T007 [US1] The body of every page against REST framework itself in tests/integration/test_states.py
 
 ## Phase 4: User Story 2 - Trying an API (P1)
 
@@ -36,4 +36,4 @@
 
 - [ ] T013 README, docs/ and pictures
 - [ ] T014 Package check, preview and release workflow
-- [ ] T015 Older releases of REST framework in noxfile.py and CI
+- [x] T015 Older releases of REST framework in noxfile.py and CI

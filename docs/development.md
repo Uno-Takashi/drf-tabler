@@ -57,7 +57,7 @@ uv run python scripts/screenshot.py artifacts/phone --only login,detail --scheme
 uv run python scripts/build_preview.py build/preview     # all pages as static files
 ```
 
-CI publishes the preview of `main` on [GitHub Pages](https://uno-takashi.github.io/drf-tabler/).
+CI publishes the preview of `main` on [GitHub Pages](https://drf-tabler.u-not.app/).
 
 ## Architecture
 

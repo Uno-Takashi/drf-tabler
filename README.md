@@ -1,7 +1,7 @@
 # drf-tabler
 
 [![CI](https://github.com/Uno-Takashi/drf-tabler/actions/workflows/ci.yml/badge.svg)](https://github.com/Uno-Takashi/drf-tabler/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Funo-takashi.github.io%2Fdrf-tabler%2Fcoverage%2Fbadge.json)](https://uno-takashi.github.io/drf-tabler/coverage/)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fdrf-tabler.u-not.app%2Fcoverage%2Fbadge.json)](https://drf-tabler.u-not.app/coverage/)
 [![PyPI](https://img.shields.io/pypi/v/drf-tabler)](https://pypi.org/project/drf-tabler/)
 
 The [browsable API](https://www.django-rest-framework.org/topics/browsable-api/) of Django REST framework in the design
@@ -16,7 +16,7 @@ of [Tabler](https://tabler.io): lists, details, forms, filters, pages, the sign-
 - **Tested** in Chromium, Firefox and WebKit: the contrast on all pages, the menus, tabs and boxes, and the look of the
   parts against Tabler itself.
 
-[Look at all pages in the preview](https://uno-takashi.github.io/drf-tabler/).
+[Look at all pages in the preview](https://drf-tabler.u-not.app/).
 
 ## Installation
 

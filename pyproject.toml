@@ -38,7 +38,7 @@ classifiers = [
 
 [project.urls]
 Documentation = "https://github.com/Uno-Takashi/drf-tabler/tree/main/docs"
-Preview = "https://uno-takashi.github.io/drf-tabler/"
+Preview = "https://drf-tabler.u-not.app/"
 Changelog = "https://github.com/Uno-Takashi/drf-tabler/blob/main/CHANGELOG.md"
 Source = "https://github.com/Uno-Takashi/drf-tabler"
 Issues = "https://github.com/Uno-Takashi/drf-tabler/issues"
